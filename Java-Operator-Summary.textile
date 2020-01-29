@@ -1,0 +1,37 @@
+Operator    Meaning
+
+***
+_+_           Addition
+_-_           Subtraction
+_*_           Multiplication
+_/_           Division
+_%_           Modulus
+_<_           Less than
+_>_           Greater than
+_<=_          Less than or equal to
+_>=_          Greater than or equal to
+_==_          Equal
+_!=_          Not equal
+_&&_          Logical AND
+_||_          Logical OR
+_!_           Logical NOT
+_&_           AND
+_|_           OR
+_^_           XOR
+_<<_          Left shift
+_>>_          Right shift
+_>>>_         Zero fill right shift
+_~_           Complement
+_=_           Assignment
+_++_          Increment
+_--_          Decrement
+_+=_          Add and assign
+_-=_          Subtract and assign
+_*=_          Multiply and assign
+_/=_          Divide and assign
+_%=_          Modulus and assign
+_&=_          AND and assign
+_|=_          OR and assign
+_<<=_         Left shift and assign
+_>>=_         Right shift and assign
+_>>>=_        Zero fill right shift and assign`
