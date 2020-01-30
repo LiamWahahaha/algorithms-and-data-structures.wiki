@@ -47,4 +47,10 @@
   * In Scala
     * Scala only supports a single `if` and optional `else` block, and does not recognize the `else if` block as a single construct.
   * In Python
-    
+    * `if (boolean test) {`
+      <br> &nbsp; `statement`
+      <br> `} elif (boolean test) {` 
+      <br> &nbsp; `statement`
+      <br> `} else {`
+      <br> &nbsp; `statement`
+      <br> `}`
