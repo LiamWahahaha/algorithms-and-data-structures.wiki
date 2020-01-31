@@ -16,6 +16,7 @@
     * []
 ## Built-in methods
 * In Java
+  * N/A
 * In Scala
   * http://www.scala-lang.org/api/current/scala/Array.html
 * In Python
@@ -54,3 +55,31 @@
       <br> `} else {`
       <br> &nbsp; `statement`
       <br> `}`
+
+# The Conditional Operator
+  * In Java
+    * `test ? true_result : false_result`
+  * In Scala
+    * `val a = if (boolean test) true_result else false_result`
+    * The ternary operator is just the normal Scala if/else syntax
+  * In Python
+    * Syntax: [on_true] if [expression] else [on_false]
+    * Direct Method by using tuples, Dictionary and lambda, e.g., `a, b = 10, 20`
+      * Use tuple for selecting an item
+        * `print( (a, b) [a < b] )`
+      * Use dictionary for selecting an item
+        * `print( {True: a, False: b} [a < b] )`
+      * Use lambda for selecting an item (more efficient than above two methods)
+        * `print( (lambda: b, lambda: a) [a < b] )`
+    * Ternary operator can be written as nested if-else
+      * `"Both a and b are equal" if a == b else "a is greater than b" if a > b else "b is greater than a"`
+
+# Switch Conditionals
+|  | Java | Scala | Python |
+|:-|:-----|:------|:-------|
+|switch Conditionals| Syntax: Just like C <br> `<expression> match {` <br> `case <pattern match>:` <br> &nbsp; `<expression>` <br> &nbsp; `break;` <br> `[case...]` <br> `default:` <br> &nbsp; `<expression>` <br> }`  | Syntax: [Using a Match Expression](https://www.oreilly.com/library/view/learning-scala/9781449368814/ch03.html) <br> `<expression> match {` <br> `case <pattern match> => <expression>` <br> `[case...]` <br> `}` | N/A |
+|for Loops| | | |
+|while and do Loops| | | |
+|do while Loops| | | |
+|Breaking Out of Loops| | | |
+|Labeled Loops| | | |
